@@ -1,1 +1,6 @@
-
+[2026-12-07 20:53:18] [SYSTEM_INIT] Loaded GatePass data for Sta. Teresa College (Bauan).
+[2026-12-07 20:54:18] [ISSUE_PASS] Issued GP-STC-0001 [1234] to Matundan -> REGISTRAR
+[2026-12-07 20:59:09] [REVOKE_PASS] Revoked GP-STC-0001 (Matundan) - Reason: Ugly [Guard: STC-Guard-1]
+[2026-12-07 21:00:27] [ISSUE_PASS] Issued GP-STC-0002 [1234] to Matundan -> REGISTRAR
+[2026-12-07 21:01:45] [ISSUE_PASS] Issued GP-STC-0003 [12] to Reinier -> REGISTRAR
+[2026-12-07 21:02:40] [ISSUE_PASS] Issued GP-STC-0004 [13] to Yvan -> REGISTRAR

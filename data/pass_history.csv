@@ -1,1 +1,2 @@
-
+passId,type,badgeNumber,visitorName,idPresented,destinationZone,purpose,timeIn,timeOut,status,extra
+GP-STC-0001,WALK_IN,1234,Matundan,Drivers License,REGISTRAR,Ewan,2026-12-07 20:54,2026-12-07 20:59,REVOKED,Contact:09910549720

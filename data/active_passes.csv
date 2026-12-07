@@ -1,1 +1,4 @@
-
+passId,type,badgeNumber,visitorName,idPresented,destinationZone,purpose,timeIn,timeOut,status,extra
+GP-STC-0002,WALK_IN,1234,Matundan,National ID,REGISTRAR,Ewan,2026-12-07 21:00,NULL,ACTIVE,Contact:09272088229
+GP-STC-0003,WALK_IN,12,Reinier,Drivers License,REGISTRAR,Issueance Of Grades,2026-12-07 21:01,NULL,ACTIVE,Contact:09910549730
+GP-STC-0004,WALK_IN,13,Yvan,Pwd Id,REGISTRAR,DropOut,2026-12-07 21:02,NULL,ACTIVE,Contact:09910122976
